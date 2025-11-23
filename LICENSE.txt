@@ -1,0 +1,13 @@
+All Rights Reserved
+
+Copyright (c) 2025 Mahmoud Salem
+
+Project completion date: 25-06-2025
+Upload date: 23-11-2025
+
+This project and all its contents, including source code, design, and resources, 
+are the sole property of Mahmoud Salem. No part of this project may be copied, 
+modified, distributed, or used in any form without the explicit written 
+permission of the author.
+
+All rights reserved.
